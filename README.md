@@ -1,6 +1,6 @@
 # ⚡ Cryptonex – AI-Powered Crypto Trading Platform
 
-**Live App:** [cryptonex-frontend.vercel.app](https://cryptonex-frontend.vercel.app/)
+**Live App:** [cryptonex-frontend.vercel.app](https://crypto-nex-rust.vercel.app/)
 **Status:** 🚀 Production-Ready Prototype | 📈 Scalable Architecture
 
 ---
